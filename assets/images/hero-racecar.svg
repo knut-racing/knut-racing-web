@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <radialGradient id="whiteStudioGlow" cx="56%" cy="54%" r="52%">
+      <stop offset="0%" stop-color="#F1ECEC" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#F8F9FB" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="56%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#1A1B20" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#701E20" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carbonBody" x1="200" y1="320" x2="1050" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B2E36"/>
+      <stop offset="45%" stop-color="#191B21"/>
+      <stop offset="100%" stop-color="#0E1014"/>
+    </linearGradient>
+    <linearGradient id="knutLivery" x1="250" y1="360" x2="980" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9E1F24"/>
+      <stop offset="50%" stop-color="#701E20"/>
+      <stop offset="100%" stop-color="#4A1114"/>
+    </linearGradient>
+    <pattern id="carbonWeaveLight" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#181A20"/>
+      <path d="M0 0 H4 V4 H0 Z M4 4 H8 V8 H4 Z" fill="#23262E"/>
+    </pattern>
+    <pattern id="lightGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#701E20" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Clean White Studio Backdrop -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect width="1280" height="720" fill="url(#lightGrid)"/>
+  <ellipse cx="700" cy="400" rx="540" ry="260" fill="url(#whiteStudioGlow)"/>
+
+  <!-- Subtle Technical Telemetry Arcs -->
+  <g opacity="0.25">
+    <line x1="120" y1="538" x2="1190" y2="538" stroke="#94989E" stroke-width="1"/>
+    <line x1="260" y1="558" x2="1160" y2="558" stroke="#701E20" stroke-width="1.5" stroke-dasharray="14 8"/>
+    <circle cx="885" cy="245" r="185" stroke="#701E20" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 10"/>
+    <circle cx="885" cy="245" r="235" stroke="#94989E" stroke-opacity="0.45" stroke-width="0.8"/>
+  </g>
+
+  <!-- Studio Floor Contact Shadow -->
+  <ellipse cx="725" cy="534" rx="430" ry="24" fill="url(#floorShadow)"/>
+
+  <!-- E-Formula Carbon + KNUT Burgundy Racecar (Inspired by Team Poster Car) -->
+  <g transform="translate(65, 22)">
+    <!-- Large High-Downforce Formula Student Rear Wing -->
+    <path d="M975 245 L1088 228 L1098 352 L995 365 Z" fill="url(#carbonWeaveLight)" stroke="#4B505C" stroke-width="1.6"/>
+    <path d="M970 236 L1092 218 L1096 244 L974 260 Z" fill="url(#knutLivery)"/>
+    <path d="M982 288 L1094 274 L1096 292 L984 306 Z" fill="#23262E" stroke="#D4D8DF" stroke-opacity="0.55" stroke-width="1"/>
+    <path d="M998 355 L1018 448 L1038 448 L1020 355 Z" fill="#1D1F26"/>
+
+    <!-- Roll Hoop / Main Safety Structure -->
+    <path d="M685 330 L725 256 L758 256 L810 354 Z" fill="url(#carbonBody)" stroke="#4B505C" stroke-width="2"/>
+    <path d="M726 266 L752 266 L784 348 L704 348 Z" fill="#701E20"/>
+    <circle cx="742" cy="278" r="9" fill="#FFFFFF" stroke="#701E20" stroke-width="2"/>
+
+    <!-- Undertray / Carbon Diffuser -->
+    <path d="M265 492 L960 492 L1035 462 L1030 486 L960 506 L262 506 Z" fill="#15171D"/>
+
+    <!-- Carbon Monocoque & Sculpted Body -->
+    <path d="M242 456 C295 420 390 398 485 396 L595 394 C625 360 662 346 726 346 L832 354 C908 370 956 410 988 455 L958 488 L296 488 Z" fill="url(#carbonWeaveLight)" stroke="#2F333D" stroke-width="1.5"/>
+
+    <!-- KNUT Burgundy Livery Stripe & Sidepod Highlight -->
+    <path d="M250 458 C312 430 408 412 530 406 L535 424 C420 430 326 448 264 474 Z" fill="url(#knutLivery)"/>
+    <path d="M585 405 C648 398 770 406 890 440 L868 480 L578 480 Z" fill="url(#carbonBody)" stroke="#701E20" stroke-width="2"/>
+    <path d="M635 442 L808 450 L798 468 L628 460 Z" fill="url(#knutLivery)"/>
+    <path d="M816 450 L846 452 L838 469 L808 468 Z" fill="#2B548B"/>
+    <path d="M590 412 C676 408 772 420 870 446" stroke="#E5E7EB" stroke-opacity="0.7" stroke-width="1.8"/>
+
+    <!-- Cockpit & Helmet -->
+    <path d="M554 396 C590 368 656 362 710 368 L692 396 Z" fill="#0E1014"/>
+    <circle cx="662" cy="356" r="24" fill="#181A20" stroke="#4B505C" stroke-width="1.8"/>
+    <path d="M640 352 C645 338 672 336 683 348 L675 358 L642 358 Z" fill="#2B548B"/>
+
+    <!-- High-Downforce Front Wing -->
+    <path d="M174 486 L316 470 L324 500 L168 504 Z" fill="url(#carbonWeaveLight)" stroke="#4B505C" stroke-width="1.4"/>
+    <path d="M164 494 L306 488 L302 503 L166 504 Z" fill="url(#knutLivery)"/>
+
+    <!-- Exposed Formula Pushrod & Wishbones -->
+    <g stroke="#4B505C" stroke-width="2.6" stroke-linecap="round">
+      <line x1="418" y1="442" x2="355" y2="462"/>
+      <line x1="426" y1="472" x2="355" y2="468"/>
+      <line x1="436" y1="415" x2="358" y2="466" stroke="#701E20" stroke-width="2.4"/>
+      <line x1="875" y1="435" x2="945" y2="458"/>
+      <line x1="875" y1="476" x2="945" y2="465"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <g transform="translate(362, 464)">
+      <circle cx="0" cy="0" r="56" fill="#14161B" stroke="#2D313A" stroke-width="3"/>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#22252C" stroke-width="8"/>
+      <circle cx="0" cy="0" r="34" fill="#1A1C23" stroke="#9CA3AF" stroke-width="1.8"/>
+      <path d="M-22 -14 A 26 26 0 0 1 12 -24" stroke="#9E1F24" stroke-width="5" stroke-linecap="round"/>
+      <g stroke="#D4D8DF" stroke-width="2.2">
+        <line x1="0" y1="-32" x2="0" y2="32"/>
+        <line x1="-32" y1="0" x2="32" y2="0"/>
+        <line x1="-22" y1="-22" x2="22" y2="22"/>
+        <line x1="-22" y1="22" x2="22" y2="-22"/>
+      </g>
+      <circle cx="0" cy="0" r="9" fill="#701E20" stroke="#FFFFFF" stroke-width="1.6"/>
+    </g>
+
+    <!-- Rear Wheel -->
+    <g transform="translate(948, 458)">
+      <circle cx="0" cy="0" r="62" fill="#14161B" stroke="#2D313A" stroke-width="3.5"/>
+      <circle cx="0" cy="0" r="49" fill="none" stroke="#22252C" stroke-width="9"/>
+      <circle cx="0" cy="0" r="37" fill="#1A1C23" stroke="#9CA3AF" stroke-width="2"/>
+      <path d="M-24 -16 A 28 28 0 0 1 14 -26" stroke="#9E1F24" stroke-width="5.5" stroke-linecap="round"/>
+      <g stroke="#D4D8DF" stroke-width="2.4">
+        <line x1="0" y1="-35" x2="0" y2="35"/>
+        <line x1="-35" y1="0" x2="35" y2="0"/>
+        <line x1="-24" y1="-24" x2="24" y2="24"/>
+        <line x1="-24" y1="24" x2="24" y2="-24"/>
+      </g>
+      <circle cx="0" cy="0" r="10" fill="#701E20" stroke="#FFFFFF" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

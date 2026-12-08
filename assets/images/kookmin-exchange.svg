@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <pattern id="exGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#701E20" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="exAccent" x1="0" y1="0" x2="1024" y2="768" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F0F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" fill="url(#exAccent)"/>
+  <rect width="1024" height="768" fill="url(#exGrid)"/>
+  <rect x="44" y="44" width="936" height="680" rx="20" fill="#FFFFFF" stroke="#E4E7EE" stroke-width="2"/>
+  <rect x="44" y="44" width="936" height="12" rx="6" fill="#701E20"/>
+
+  <!-- Technical Exchange Diagram -->
+  <g transform="translate(512, 315)">
+    <circle cx="-135" cy="0" r="88" fill="#FBF5F5" stroke="#701E20" stroke-width="3"/>
+    <circle cx="135" cy="0" r="88" fill="#F3F6FA" stroke="#2B548B" stroke-width="3"/>
+    <path d="M-40 -14 H40 M24 -26 L42 -14 L24 -2" stroke="#701E20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40 14 H-40 M-24 2 L-42 14 L-24 26" stroke="#2B548B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-135" y="-6" text-anchor="middle" fill="#701E20" font-family="sans-serif" font-size="24" font-weight="800">KNUT</text>
+    <text x="-135" y="22" text-anchor="middle" fill="#4E5461" font-family="monospace" font-size="14" font-weight="700">RACING</text>
+    <text x="135" y="-6" text-anchor="middle" fill="#2B548B" font-family="sans-serif" font-size="22" font-weight="800">KOOKMIN</text>
+    <text x="135" y="22" text-anchor="middle" fill="#4E5461" font-family="monospace" font-size="14" font-weight="700">FORMULA</text>
+  </g>
+
+  <text x="512" y="486" text-anchor="middle" fill="#701E20" font-family="monospace" font-size="18" font-weight="700" letter-spacing="3">UNIVERSITY TECHNICAL EXCHANGE</text>
+  <text x="512" y="534" text-anchor="middle" fill="#14151A" font-family="sans-serif" font-size="34" font-weight="800">국민대학교 자작차 팀 방문 · 기술 교류</text>
+  <text x="512" y="578" text-anchor="middle" fill="#525763" font-family="sans-serif" font-size="20">차량 제작 노하우 · 섀시 및 전장 설계 벤치마킹</text>
+</svg>

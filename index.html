@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KNUT RACING | 국립한국교통대학교 E-Formula 자작자동차 팀</title>
+  <meta name="description" content="국립한국교통대학교 E-Formula 자작자동차 팀 KNUT RACING 공식 홈페이지 · 2026 스마트 e-모빌리티 금상·대상 수상 · 2027 Formula Student Korea & China" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KNUT RACING | 국립한국교통대학교 E-Formula 자작자동차 팀" />
+  <meta property="og:description" content="2027 Formula Student Korea & China · KSAE EV 참가 목표, KNUT RACING 팀 활동 및 스폰서십 문의" />
+  <meta name="theme-color" content="#701E20" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/knut-racing-crest.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="KNUT RACING Home">
+        <img src="./assets/images/knut-racing-crest.svg" alt="KNUT RACING Crest" class="brand-crest" />
+        <div class="brand-text">
+          <span class="brand-name">KNUT RACING</span>
+          <span class="brand-sub" data-i18n-univ>국립한국교통대학교 · E-FORMULA</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#competitions" data-ko="참가 대회" data-en="EVENTS">참가 대회</a>
+        <a href="#teams" data-ko="E-Formula &amp; 파트" data-en="E-FORMULA">E-Formula &amp; 파트</a>
+        <a href="#activities" data-ko="활동 실적" data-en="ACTIVITIES">활동 실적</a>
+        <a href="#branding-map" data-ko="로고 노출" data-en="BRANDING">로고 노출</a>
+        <a href="#partners" data-ko="파트너" data-en="PARTNERS">파트너</a>
+        <a href="#contact" data-ko="스폰서 문의" data-en="CONTACT">스폰서 문의</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ko">KR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop" data-ko="스폰서 문의" data-en="SPONSOR US">스폰서 문의</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid-layout">
+          <div>
+            <div class="hero-badge">
+              <span class="pulse-dot"></span>
+              <span id="heroEyebrow">국립한국교통대학교 자작 포뮬러 팀 · E-FORMULA</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span id="heroTitle1">KNUT RACING</span><br />
+              <span class="accent" id="heroTitle2">E-FORMULA TEAM</span>
+            </h1>
+
+            <p class="hero-subtitle" id="heroSubtitle"></p>
+
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-primary" data-ko="스폰서십 문의하기" data-en="Sponsorship Inquiry">
+                스폰서십 문의하기
+              </a>
+              <a href="#activities" class="btn btn-outline" data-ko="활동 실적 · 개발 현황 보기" data-en="Activities &amp; Development">
+                활동 실적 · 개발 현황 보기
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <span class="hero-visual-tag">KNUT RACING · E-FORMULA</span>
+            <img src="./assets/images/hero-racecar.svg" alt="KNUT Racing E-Formula Concept" class="hero-car-img" />
+          </div>
+        </div>
+
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+    </section>
+
+    <!-- ================= 2027 COMPETITIONS & PARTNERSHIP VALUE ================= -->
+    <section class="section section--soft" id="competitions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" id="compEyebrow">2027 COMPETITION ROADMAP</span>
+          <h2 class="section-title" id="compTitle"></h2>
+          <p class="section-lead" id="compLead"></p>
+        </div>
+        <div class="comp-grid reveal" id="compGrid"></div>
+
+        <div class="section-header reveal" id="why-sponsor" style="margin-top: 24px;">
+          <span class="eyebrow" id="whyEyebrow">PARTNERSHIP VALUE</span>
+          <h2 class="section-title" id="whyTitle"></h2>
+          <p class="section-lead" id="whyLead"></p>
+        </div>
+        <div class="pillars-grid reveal" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= E-FORMULA DEVELOPMENT (CATIA FRAME) & 6 TEAMS ================= -->
+    <section class="section section--white" id="teams">
+      <div class="container">
+        <div class="cars-header-row reveal">
+          <div>
+            <span class="eyebrow" data-ko="E-FORMULA &amp; ENGINEERING" data-en="E-FORMULA &amp; ENGINEERING">E-FORMULA &amp; ENGINEERING</span>
+            <h2 class="section-title" data-ko="차량 개발(CATIA) &amp; 6개 전문 파트" data-en="Vehicle Development (CATIA) &amp; 6 Teams">차량 개발(CATIA) &amp; 6개 전문 파트</h2>
+            <p class="section-lead" data-ko="CATIA 기반 스페이스프레임 3D 설계를 비롯해 동역학·에어로·전기 구동·전장 시스템과 스폰서십 미디어 홍보까지 6개 파트가 협업합니다." data-en="Six specialized teams collaborate across CATIA chassis design, dynamics, aero, EV powertrain, operations, and media."></p>
+          </div>
+          <div class="cars-tabs" id="carsTabs" role="tablist" aria-label="Vehicle Views"></div>
+        </div>
+
+        <div class="car-showcase-grid reveal" id="carShowcase"></div>
+
+        <div class="subsystems-grid reveal" id="subsystemsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM ACTIVITIES & 2026 ACHIEVEMENTS ================= -->
+    <section class="section section--soft" id="activities">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" id="actEyebrow">ACTIVITIES &amp; TRACK RECORD</span>
+          <h2 class="section-title" id="actTitle"></h2>
+          <p class="section-lead" id="actLead"></p>
+        </div>
+        <div class="activities-grid reveal" id="activitiesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE BRANDING ZONE MAP ================= -->
+    <section class="section section--white" id="branding-map">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-ko="LIVERY &amp; MEDIA EXPOSURE" data-en="LIVERY &amp; MEDIA EXPOSURE">LIVERY &amp; MEDIA EXPOSURE</span>
+          <h2 class="section-title" data-ko="차량 및 미디어 로고 노출 안내" data-en="Vehicle &amp; Media Branding Placement">차량 및 미디어 로고 노출 안내</h2>
+          <p class="section-lead" data-ko="차량의 각 번호 영역을 클릭하면 스폰서 기업 로고가 부착되는 위치와 홍보 활용 방식을 확인하실 수 있습니다." data-en="Select any numbered node on the car schematic to preview sponsor branding zones and media coverage."></p>
+        </div>
+
+        <div class="branding-layout reveal">
+          <div class="blueprint-box">
+            <div class="blueprint-hint">
+              <span data-ko="INTERACTIVE CAR LIVERY MAP · 번호 핀을 클릭해 보세요" data-en="INTERACTIVE CAR LIVERY MAP · Click any numbered node">INTERACTIVE CAR LIVERY MAP · 번호 핀을 클릭해 보세요</span>
+              <span style="color: var(--knut-burgundy); font-weight: 700;">E-FORMULA LIVERY</span>
+            </div>
+
+            <svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" aria-label="KNUT Racing Car Branding Placement Map">
+              <defs>
+                <pattern id="bpGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#701E20" stroke-opacity="0.06" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="720" height="260" rx="8" fill="#F8F9FB"/>
+              <rect width="720" height="260" rx="8" fill="url(#bpGridLight)"/>
+
+              <line x1="35" y1="215" x2="685" y2="215" stroke="#94989E" stroke-width="1.5"/>
+
+              <g>
+                <path d="M585 88 L645 80 L652 135 L594 142 Z" fill="#1F222A" stroke="#4B505C" stroke-width="1.5"/>
+                <path d="M582 84 L650 75 L652 90 L585 98 Z" fill="#701E20"/>
+                <path d="M412 132 L438 78 L462 78 L495 142 Z" fill="#1F222A" stroke="#4B505C" stroke-width="1.6"/>
+                <path d="M105 182 C145 156 210 144 285 142 L348 140 C372 118 405 112 455 112 L520 120 C562 130 590 156 608 182 L585 200 L132 200 Z" fill="#23262E" stroke="#14151A" stroke-width="1.4"/>
+                <path d="M312 148 C362 145 450 150 515 168 L505 192 L310 192 Z" fill="#701E20"/>
+                <path d="M68 195 L155 186 L160 206 L64 208 Z" fill="#1F222A" stroke="#4B505C" stroke-width="1.4"/>
+                <circle cx="385" cy="112" r="15" fill="#181A20" stroke="#4B505C" stroke-width="1.6"/>
+                <path d="M372 110 H396" stroke="#2B548B" stroke-width="4" stroke-linecap="round"/>
+                <g transform="translate(182, 185)">
+                  <circle r="31" fill="#14161B" stroke="#4B505C" stroke-width="2"/>
+                  <circle r="18" fill="#242730" stroke="#701E20" stroke-width="2"/>
+                </g>
+                <g transform="translate(565, 182)">
+                  <circle r="34" fill="#14161B" stroke="#4B505C" stroke-width="2"/>
+                  <circle r="20" fill="#242730" stroke="#701E20" stroke-width="2"/>
+                </g>
+              </g>
+
+              <g id="brandingHotspots"></g>
+            </svg>
+          </div>
+
+          <div class="zone-inspector" id="zoneInspector"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERS & SPONSORSHIP INQUIRY FORM ================= -->
+    <section class="section section--soft" id="partners">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-ko="PARTNERS &amp; SUPPORTERS" data-en="PARTNERS &amp; SUPPORTERS">PARTNERS &amp; SUPPORTERS</span>
+          <h2 class="section-title" data-ko="파트너 및 협력 기관" data-en="Partners &amp; Collaborators">파트너 및 협력 기관</h2>
+          <p class="section-lead" id="partnersNotice"></p>
+        </div>
+
+        <div class="partners-grid reveal" id="partnersGrid"></div>
+
+        <div class="contact-grid reveal" id="contact">
+          <div class="contact-card">
+            <span class="eyebrow" data-ko="SPONSORSHIP CONTACT" data-en="SPONSORSHIP CONTACT">SPONSORSHIP CONTACT</span>
+            <h3 style="margin: 10px 0 6px; font-size: 1.5rem;" data-ko="KNUT RACING 스폰서십 문의" data-en="Contact KNUT RACING">KNUT RACING 스폰서십 문의</h3>
+            <p style="margin: 0 0 18px; color: var(--text-secondary); font-size: 0.92rem;" data-ko="별도의 고정 후원 등급 없이 재정·부품·가공·소프트웨어 등 기업 상황에 맞춘 협의를 진행합니다. 편하게 연락해 주세요." data-en="We discuss financial, component, machining, or software support flexibly without fixed tier constraints.">
+              별도의 고정 후원 등급 없이 재정·부품·가공·소프트웨어 등 기업 상황에 맞춘 협의를 진행합니다. 편하게 연락해 주세요.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-label" data-ko="프로젝트 매니저 (PM)" data-en="PROJECT MANAGER">프로젝트 매니저 (PM)</div>
+              <div class="contact-value" id="contactManager"></div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label" data-ko="공식 이메일" data-en="OFFICIAL EMAIL">공식 이메일</div>
+              <div class="contact-value">
+                <span id="contactEmail"></span>
+                <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn" data-ko="주소 복사" data-en="Copy">주소 복사</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label" data-ko="연락처" data-en="PHONE">연락처</div>
+              <div class="contact-value">
+                <a id="contactPhoneLink" href="tel:01096840429"></a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label" data-ko="소속 대학" data-en="UNIVERSITY">소속 대학</div>
+              <div class="contact-value" id="contactAddress"></div>
+            </div>
+
+            <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="https://www.instagram.com/knut_racing_/" id="instagramLink" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Instagram (@knut_racing_)
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-card" id="sponsorForm">
+            <h3 style="margin: 0 0 16px; font-size: 1.35rem;" data-ko="스폰서 문의 양식" data-en="Sponsorship Inquiry Form">스폰서 문의 양식</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="companyInput" data-ko="기업 / 기관명 *" data-en="Company / Organization *">기업 / 기관명 *</label>
+                <input type="text" id="companyInput" name="company" required placeholder="예: (주)모빌리티테크" />
+              </div>
+              <div class="form-group">
+                <label for="personInput" data-ko="담당자 성함 및 직함 *" data-en="Contact Person *">담당자 성함 및 직함 *</label>
+                <input type="text" id="personInput" name="person" required placeholder="예: 홍길동 매니저" />
+              </div>
+              <div class="form-group">
+                <label for="emailInput" data-ko="회신 받을 이메일 또는 연락처 *" data-en="Email or Phone *">회신 받을 이메일 또는 연락처 *</label>
+                <input type="text" id="emailInput" name="email" required placeholder="name@company.com / 010-0000-0000" />
+              </div>
+              <div class="form-group">
+                <label for="supportSelect" data-ko="희망 협력 분야" data-en="Support Type">희망 협력 분야</label>
+                <select id="supportSelect" name="supportType">
+                  <option value="재정 후원">재정(금전) 후원</option>
+                  <option value="부품 · 소재 지원">부품 · 소재 · 물품 지원</option>
+                  <option value="정밀 가공 · 제작 지원">정밀 가공 · 제작 지원</option>
+                  <option value="CAD/CAE 소프트웨어 지원">CAD/CAE 소프트웨어 지원</option>
+                  <option value="산학 협력 · 기타 상담">산학 협력 · 기타 상담</option>
+                </select>
+              </div>
+              <div class="form-group is-full">
+                <label for="messageInput" data-ko="문의 내용" data-en="Message">문의 내용</label>
+                <textarea id="messageInput" name="message" rows="5" placeholder="검토 중이신 후원 방향, 지원 가능 품목, 미팅 희망 일정 등을 편하게 적어주세요."></textarea>
+              </div>
+              <div class="form-group is-full">
+                <button type="submit" class="btn btn-primary" data-ko="스폰서 문의 보내기" data-en="Submit Inquiry">스폰서 문의 보내기</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <img src="./assets/images/knut-racing-crest.svg" alt="KNUT RACING" style="width: 30px; height: 30px;" />
+        <div>
+          <strong style="color: #ffffff;">KNUT RACING</strong> ·
+          <span data-ko="국립한국교통대학교 E-Formula 자작자동차 팀" data-en="Korea National University of Transportation E-Formula Team">국립한국교통대학교 E-Formula 자작자동차 팀</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">TOP</a>
+        <a href="#competitions" data-ko="참가 대회" data-en="EVENTS">참가 대회</a>
+        <a href="#activities" data-ko="활동 실적" data-en="ACTIVITIES">활동 실적</a>
+        <a href="#contact" data-ko="스폰서 문의" data-en="CONTACT">스폰서 문의</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data/team-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
