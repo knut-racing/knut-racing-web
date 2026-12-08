@@ -19,8 +19,15 @@ window.KNUT_DATA = {
     email: "knut.formula0429@gmail.com",
     instagramHandle: "@knut_racing_",
     instagramUrl: "https://www.instagram.com/knut_racing_/",
+    githubRepoUrl: "https://github.com/knut-racing/knut-racing-web",
     // [선택] Formspree 등 무료 폼 엔드포인트를 발급받으면 아래에 URL을 넣으세요.
-    formEndpoint: ""
+    formEndpoint: "",
+    // [선택] 모든 방문자/팀원이 홈페이지에서 바로 활동 사진을 업로드·공유하려면
+    // Supabase 무료 프로젝트 URL과 Anon Key를 입력하세요 (README.md 참고).
+    supabaseUrl: "",
+    supabaseAnonKey: "",
+    supabaseBucket: "activity-photos",
+    supabaseTable: "activities"
   },
 
   hero: {

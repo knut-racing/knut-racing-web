@@ -9,7 +9,7 @@
   <meta property="og:title" content="KNUT RACING | 국립한국교통대학교 E-Formula 자작자동차 팀" />
   <meta property="og:description" content="2027 Formula Student Korea & China · KSAE EV 참가 목표, KNUT RACING 팀 활동 및 스폰서십 문의" />
   <meta name="theme-color" content="#701E20" />
-  <link rel="icon" type="image/svg+xml" href="./assets/images/knut-racing-crest.svg" />
+  <link rel="icon" type="image/png" href="./assets/images/knut-official-icon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,11 +23,11 @@
   <header class="site-header" id="siteHeader">
     <div class="container nav-inner">
       <a href="#hero" class="brand" aria-label="KNUT RACING Home">
-        <img src="./assets/images/knut-racing-crest.svg" alt="KNUT RACING Crest" class="brand-crest" />
-        <div class="brand-text">
-          <span class="brand-name">KNUT RACING</span>
-          <span class="brand-sub" data-i18n-univ>국립한국교통대학교 · E-FORMULA</span>
-        </div>
+        <span class="brand-logo-badge">
+          <img src="./assets/images/knut-official-logo.png" alt="KNUT RACING Official Logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub" data-i18n-univ>국립한국교통대학교 · E-FORMULA</span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
@@ -125,15 +125,22 @@
       </div>
     </section>
 
-    <!-- ================= TEAM ACTIVITIES & 2026 ACHIEVEMENTS ================= -->
+    <!-- ================= TEAM ACTIVITIES & PHOTO UPLOAD ================= -->
     <section class="section section--soft" id="activities">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" id="actEyebrow">ACTIVITIES &amp; TRACK RECORD</span>
-          <h2 class="section-title" id="actTitle"></h2>
-          <p class="section-lead" id="actLead"></p>
+        <div class="activities-header-row reveal">
+          <div>
+            <span class="eyebrow" id="actEyebrow">ACTIVITIES &amp; TRACK RECORD</span>
+            <h2 class="section-title" id="actTitle"></h2>
+            <p class="section-lead" id="actLead"></p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="openActivityModalBtn" data-ko="+ 활동 사진 추가" data-en="+ Add Activity Photo">
+            + 활동 사진 추가
+          </button>
         </div>
+
         <div class="activities-grid reveal" id="activitiesGrid"></div>
+        <div class="activities-status-bar is-hidden" id="activitiesStatusBar"></div>
       </div>
     </section>
 
@@ -285,10 +292,11 @@
   <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div style="display: flex; align-items: center; gap: 12px;">
-        <img src="./assets/images/knut-racing-crest.svg" alt="KNUT RACING" style="width: 30px; height: 30px;" />
+      <div class="footer-brand-wrap">
+        <span class="footer-logo-badge">
+          <img src="./assets/images/knut-official-logo.png" alt="KNUT RACING" class="footer-logo-img" />
+        </span>
         <div>
-          <strong style="color: #ffffff;">KNUT RACING</strong> ·
           <span data-ko="국립한국교통대학교 E-Formula 자작자동차 팀" data-en="Korea National University of Transportation E-Formula Team">국립한국교통대학교 E-Formula 자작자동차 팀</span>
         </div>
       </div>
@@ -300,6 +308,75 @@
       </div>
     </div>
   </footer>
+
+  <!-- ================= ACTIVITY PHOTO UPLOAD MODAL ================= -->
+  <div class="modal-backdrop is-hidden" id="activityModal" role="dialog" aria-modal="true" aria-labelledby="activityModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" data-ko="ADD ACTIVITY PHOTO" data-en="ADD ACTIVITY PHOTO">ADD ACTIVITY PHOTO</span>
+          <h3 class="modal-title" id="activityModalTitle" data-ko="팀 주요 활동 · 사진 추가하기" data-en="Add Team Activity Photo">팀 주요 활동 · 사진 추가하기</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeActivityModalBtn" aria-label="닫기">×</button>
+      </div>
+
+      <p class="modal-mode-note" id="modalStorageNotice"></p>
+
+      <form id="activityUploadForm" class="form-grid">
+        <div class="form-group is-full">
+          <label for="actPhotoInput" data-ko="활동 사진 선택 *" data-en="Select Photo *">활동 사진 선택 *</label>
+          <input type="file" id="actPhotoInput" accept="image/*" required />
+          <div class="photo-preview-box is-hidden" id="actPhotoPreviewBox">
+            <img id="actPhotoPreviewImg" alt="Preview" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="actTagInput" data-ko="활동 구분" data-en="Category">활동 구분</label>
+          <select id="actTagInput">
+            <option value="2026 COMPETITION">대회 참가 (COMPETITION)</option>
+            <option value="AWARD WINNING">수상 실적 (AWARD)</option>
+            <option value="TECH EXCHANGE">대학 · 팀 교류 (EXCHANGE)</option>
+            <option value="BUILD &amp; TEST">차량 제작 · 주행 테스트 (BUILD)</option>
+            <option value="TEAM ACTIVITY">기타 팀 활동 (ACTIVITY)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="actDateInput" data-ko="날짜 / 장소 *" data-en="Date / Location *">날짜 / 장소 *</label>
+          <input type="text" id="actDateInput" required placeholder="예: 2026. 11. · 국민대학교" />
+        </div>
+
+        <div class="form-group is-full">
+          <label for="actTitleInput" data-ko="활동 제목 *" data-en="Title *">활동 제목 *</label>
+          <input type="text" id="actTitleInput" required placeholder="예: 국민대학교 자작차 팀 방문 교류" />
+        </div>
+
+        <div class="form-group is-full">
+          <label for="actDescInput" data-ko="활동 설명 *" data-en="Description *">활동 설명 *</label>
+          <textarea id="actDescInput" rows="3" required placeholder="활동 내용과 성과를 간단히 입력해 주세요."></textarea>
+        </div>
+
+        <div class="form-group is-full" style="display: flex; flex-direction: row; gap: 10px; justify-content: flex-end; flex-wrap: wrap;">
+          <button type="button" class="btn btn-outline btn-sm" id="cancelActivityModalBtn" data-ko="취소" data-en="Cancel">취소</button>
+          <button type="submit" class="btn btn-primary btn-sm" id="submitActivityBtn" data-ko="활동 추가하기" data-en="Add Activity">활동 추가하기</button>
+        </div>
+      </form>
+
+      <!-- Export / Permanent Publish Helper (Shown after adding locally on static GitHub Pages) -->
+      <div class="export-helper is-hidden" id="activityExportHelper">
+        <h4 class="export-title" data-ko="다른 방문자에게도 모두 보이게 영구 등록하는 방법" data-en="Publish Permanently for All Visitors">다른 방문자에게도 모두 보이게 영구 등록하는 방법</h4>
+        <p class="export-desc" data-ko="현재 방금 올린 사진은 이 브라우저에 저장되었습니다. GitHub 저장소(team-data.js)에 반영하거나 팀 담당자에게 제보해 전체 홈페이지에 게시할 수 있습니다." data-en="This photo is saved in your browser. Export it for GitHub (team-data.js) or send it to the team admin to publish globally.">
+          현재 방금 올린 사진은 이 브라우저에 저장되었습니다. GitHub 저장소(team-data.js)에 반영하거나 팀 담당자에게 제보해 전체 홈페이지에 게시할 수 있습니다.
+        </p>
+        <div class="export-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="downloadCompressedImgBtn" data-ko="압축 사진 저장 (.jpg)" data-en="Download Image (.jpg)">압축 사진 저장 (.jpg)</button>
+          <button type="button" class="btn btn-outline btn-sm" id="copyActivitySnippetBtn" data-ko="team-data.js 코드 복사" data-en="Copy team-data.js Code">team-data.js 코드 복사</button>
+          <a href="#" id="submitEmailActivityBtn" class="btn btn-primary btn-sm" data-ko="팀 메일로 제보하기" data-en="Email to Team Admin">팀 메일로 제보하기</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
